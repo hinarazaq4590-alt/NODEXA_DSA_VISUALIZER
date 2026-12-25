@@ -1,0 +1,2 @@
+# No external packages needed.
+# Only the Python standard library (tkinter) is used.
